@@ -1,0 +1,43 @@
+name: untitled16namename
+description: A sophisticated notepad application using Hive for local storage.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- 1. مكتبات الواجهة الأساسية ---
+  cupertino_icons: ^1.0.2
+
+  # --- 2. التخزين المحلي (Hive) ---
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # --- 3. قاعدة بيانات SQLite (القديمة - محتفظ بها) ---
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # --- 4. إدارة الحالة (Provider) ---
+  provider: ^6.1.1
+
+  # --- 5. التعامل مع الصور (Image Picker) ---
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # --- 6. أدوات التطوير (Lints & Generators) ---
+  flutter_lints: ^3.0.0
+
+  # أدوات توليد كود Hive (اختياري لكن مفيد)
+  build_runner: ^2.4.8
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
